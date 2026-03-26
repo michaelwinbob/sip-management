@@ -1,0 +1,33 @@
+# ============================================
+# SIP NEXUS Dashboard 环境变量模板
+# 复制此文件为项目根目录的 .env 并修改对应值
+# cp scripts/env-template.txt .env
+# ============================================
+
+# ---- 数据库连接 ----
+DATABASE_URL=mysql://kamailio:KamailioSip2024@115.190.186.60:3306/kamailio
+
+# ---- Kamailio 数据库（终端管理功能）----
+KAMAILIO_DB_HOST=115.190.186.60
+KAMAILIO_DB_PORT=3306
+KAMAILIO_DB_NAME=kamailio
+KAMAILIO_DB_USER=kamailio
+KAMAILIO_DB_PASS=KamailioSip2024!
+
+# ---- 应用配置 ----
+PORT=3000
+NODE_ENV=development
+JWT_SECRET=SipNexusDashboard2024SecretKey!
+
+# ---- OAuth 认证 ----
+OAUTH_SERVER_URL=https://api.manus.im
+VITE_OAUTH_PORTAL_URL=https://manus.im
+VITE_APP_ID=sip-dashboard
+OWNER_NAME=admin
+OWNER_OPEN_ID=admin
+
+# ---- Forge API ----
+BUILT_IN_FORGE_API_URL=https://api.manus.im
+BUILT_IN_FORGE_API_KEY=placeholder
+VITE_FRONTEND_FORGE_API_KEY=placeholder
+VITE_FRONTEND_FORGE_API_URL=https://api.manus.im

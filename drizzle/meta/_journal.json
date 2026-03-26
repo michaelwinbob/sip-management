@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1774360997479,
+      "tag": "0000_lame_nuke",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1774361062688,
+      "tag": "0001_yummy_black_tarantula",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1774363847086,
+      "tag": "0002_swift_thunderbolt_ross",
+      "breakpoints": true
+    }
+  ]
+}

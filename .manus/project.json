@@ -1,0 +1,7 @@
+{
+  "name": "sip-dashboard-web",
+  "title": "SIP 仪表板",
+  "description": "SIP 服务器仪表板和管理系统",
+  "features": ["db", "server", "user"],
+  "scaffold": "web-db-user"
+}
